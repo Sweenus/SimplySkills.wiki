@@ -7,6 +7,8 @@ When you first load up the game after installing Simply Skills, you should open 
 By default, the skill tree interface can be opened by pressing '`K`'.
 In Simply Skills, you start with a single skill tree refered to as the 'Base skill tree'
 
+***
+
 ### Gaining experience
 To begin progressing in your skill tree, you will first need to gain some experience and earn a level. To see how much experience you need to reach the next level, you can open the skill tree and hover your mouse over the experience bar at the top.
 
