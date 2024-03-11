@@ -1,0 +1,13 @@
+Simply Skills is a comprehensive Skill Tree mod inspired by popular ARPG's such as Path of Exile & Last Epoch.
+Despite the name, the the mod is actually quite complex and reqiures careful thinking when investing skill points.
+
+This wiki aims to help aleviate some of this complexity, by covering the variety of features contained within the mod.
+
+## Contents
+* The Basics
+* Specialisations
+* Ascendancy
+* Respecing
+* Friendly Fire
+* Status Effects
+* FAQ
