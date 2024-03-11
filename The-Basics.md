@@ -1,5 +1,7 @@
 # The Basics
 
+![Image of the base skill tree](https://imgur.com/QqKKw4K.jpg)
+
 When you first load up the game after installing Simply Skills, you should open your keybind settings and ensure that there are no conflicting keybinds.
 
 By default, the skill tree interface can be opened by pressing '`K`'.
