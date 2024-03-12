@@ -4,8 +4,8 @@ Despite the name, the the mod is actually quite complex and reqiures careful thi
 This wiki aims to help aleviate some of this complexity, by covering the variety of features contained within the mod.
 
 ## Contents
-* The Basics
-* Specialisations
+* [The Basics](https://github.com/Sweenus/SimplySkills/wiki/The-Basics)
+* [Specialisations](https://github.com/Sweenus/SimplySkills/wiki/Specialisations)
 * Ascendancy
 * Respecing
 * Friendly Fire
