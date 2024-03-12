@@ -30,7 +30,7 @@ On the outer edges of the base tree, you will find Specilisation paths. These ar
 
 At the time of writting, there are a total of 8 specialisations in Simply Skills, these are: '`Spellblade`', '`Wizard`', '`Necromancer`', '`Cleric`', '`Crusader`', '`Berserker`', '`Ranger`', and '`Rogue`'.
 
-You can have a total of ONE Specialisation at a time, and each specialisation comes with your choice of 'Signature Ability'. For more information on Specialisations, see the Specialisation wiki page.
+You can have a total of ONE Specialisation at a time, and each specialisation comes with your choice of 'Signature Ability'. For more information on Specialisations, see the [Specialisations](https://github.com/Sweenus/SimplySkills/wiki/Specialisations) wiki page.
 
 ### Making Mistakes
-If you make a mistake with your build, worry not! You can refund any points you have invested in the base skill tree by using the Malevolent Manuscript item. See the Respecing wiki page for more information.
+If you make a mistake with your build, worry not! You can refund any points you have invested in the base skill tree by using the Malevolent Manuscript item. See the [Respeccing](https://github.com/Sweenus/SimplySkills/wiki/Respeccing) wiki page for more information.
