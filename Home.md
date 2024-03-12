@@ -6,7 +6,7 @@ This wiki aims to help aleviate some of this complexity, by covering the variety
 ## Contents
 * [The Basics](https://github.com/Sweenus/SimplySkills/wiki/The-Basics)
 * [Specialisations](https://github.com/Sweenus/SimplySkills/wiki/Specialisations)
-* Ascendancy
+* [Ascendancy](https://github.com/Sweenus/SimplySkills/wiki/Ascendancy)
 * Respecing
 * Friendly Fire
 * Status Effects
