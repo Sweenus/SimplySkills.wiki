@@ -8,6 +8,6 @@ This wiki aims to help aleviate some of this complexity, by covering the variety
 * [Specialisations](https://github.com/Sweenus/SimplySkills/wiki/Specialisations)
 * [Ascendancy](https://github.com/Sweenus/SimplySkills/wiki/Ascendancy)
 * Respecing
-* Friendly Fire
+* [Friendly Fire](https://github.com/Sweenus/SimplySkills/wiki/Friendly-Fire)
 * Status Effects
 * FAQ
